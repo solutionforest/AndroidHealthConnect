@@ -20,6 +20,16 @@
   <img src="https://img.shields.io/badge/quality-max--strict-0F172A.svg" alt="Quality max-strict" />
 </p>
 
+<p align="center">
+  <a href="https://www.npm.bet/?q=%40solutionforest%2Fandroid-health-connect">
+    <img
+      src="https://www.npm.bet/svg?q=%40solutionforest%2Fandroid-health-connect&amp;range=1y&amp;theme=light"
+      alt="npm downloads for @solutionforest/android-health-connect (last 12 months)"
+      width="720"
+    />
+  </a>
+</p>
+
 **android-health-connect** is a React Native Health Connect library (TurboModule, TypeScript, Expo-compatible) for integrating with [Android Health Connect](https://developer.android.com/health-and-fitness/health-connect) — the unified health & fitness data platform on Android 10+ (API 29+).
 
 > **iOS?** This library is Android-only. For Apple HealthKit on iOS, use [`@kingstinct/react-native-healthkit`](https://github.com/kingstinct/react-native-healthkit) alongside it.
