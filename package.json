@@ -1,6 +1,6 @@
 {
   "name": "@solutionforest/android-health-connect",
-  "version": "0.3.18",
+  "version": "0.3.19",
   "description": "React Native Health Connect library for Android — TurboModule to read/write health records (steps, heart rate, sleep, 42 types), permissions, aggregates, matchmaking, and PHR helpers.",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
@@ -269,6 +269,7 @@
     "fast-xml-parser": "^5.12.0",
     "glob@^10.5.0": "^14.0.2",
     "glob@^13.0.0": "^14.0.2",
+    "glob@^13.0.6": "^14.0.6",
     "@react-native/gradle-plugin@npm:0.88.1": "patch:@react-native/gradle-plugin@npm%3A0.88.1#~/.yarn/patches/@react-native-gradle-plugin-npm-0.88.1-29b90e0737.patch"
   }
 }
