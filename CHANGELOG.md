@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.19] - 2026-12-01
+
+### Fixed
+
+- Dependabot / transitive security bumps: `minimatch@^10.2.6` → `11.x`
+  (`GHSA-g3hv-75wg-m249`, alert #256), `cross-spawn` → `7.1.2` (Windows
+  command-injection advisories), and `glob@^13.0.6` → `14.0.6+` (ignore
+  pattern amplification).
+
 ## [0.3.18] - 2026-11-26
 
 ### Added
@@ -267,6 +276,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Stable 0.2.x line (HC `1.1.0`, AGP 8.9 / sdk 36): GitHub Packages + hosted CI parity and security dependency fixes.
 
+[0.3.19]: https://github.com/solutionforest/AndroidHealthConnect/releases/tag/v0.3.19
 [0.3.18]: https://github.com/solutionforest/AndroidHealthConnect/releases/tag/v0.3.18
 [0.3.17]: https://github.com/solutionforest/AndroidHealthConnect/releases/tag/v0.3.17
 [0.3.16]: https://github.com/solutionforest/AndroidHealthConnect/releases/tag/v0.3.16
