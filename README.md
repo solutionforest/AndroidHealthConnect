@@ -9,15 +9,20 @@
 <p align="center">
   <a href="https://github.com/solutionforest/AndroidHealthConnect/actions/workflows/ci.yml"><img src="https://github.com/solutionforest/AndroidHealthConnect/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI" /></a>
   <a href="https://www.npmjs.com/package/@solutionforest/android-health-connect"><img src="https://img.shields.io/npm/v/@solutionforest/android-health-connect.svg" alt="npm version" /></a>
-  <a href="https://www.npmjs.com/package/@solutionforest/android-health-connect"><img src="https://img.shields.io/npm/dt/@solutionforest/android-health-connect.svg" alt="npm total downloads" /></a>
   <a href="https://www.npmjs.com/package/@solutionforest/android-health-connect"><img src="https://img.shields.io/npm/dm/@solutionforest/android-health-connect.svg" alt="npm monthly downloads" /></a>
-  <a href="https://github.com/solutionforest/AndroidHealthConnect/releases"><img src="https://img.shields.io/github/v/release/solutionforest/AndroidHealthConnect" alt="GitHub release" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" /></a>
   <a href="https://developer.android.com/health-and-fitness/health-connect"><img src="https://img.shields.io/badge/platform-Android-3DDC84.svg" alt="Platform" /></a>
   <a href="https://reactnative.dev/"><img src="https://img.shields.io/badge/React%20Native-0.84%2B-61DAFB.svg" alt="React Native" /></a>
-  <img src="https://img.shields.io/badge/TypeScript-strict-3178C6.svg" alt="TypeScript strict" />
-  <img src="https://img.shields.io/badge/coverage-100%25%20lines-brightgreen.svg" alt="Coverage 100% lines" />
-  <img src="https://img.shields.io/badge/quality-max--strict-0F172A.svg" alt="Quality max-strict" />
+</p>
+
+<p align="center">
+  <a href="https://www.npm.bet/?q=%40solutionforest%2Fandroid-health-connect">
+    <img
+      src="https://www.npm.bet/svg?q=%40solutionforest%2Fandroid-health-connect&amp;range=1y&amp;theme=light"
+      alt="npm downloads for @solutionforest/android-health-connect (last 12 months)"
+      width="720"
+    />
+  </a>
 </p>
 
 **android-health-connect** is a React Native Health Connect library (TurboModule, TypeScript, Expo-compatible) for integrating with [Android Health Connect](https://developer.android.com/health-and-fitness/health-connect) — the unified health & fitness data platform on Android 10+ (API 29+).
