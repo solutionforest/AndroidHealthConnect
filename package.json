@@ -270,6 +270,8 @@
     "glob@^10.5.0": "^14.0.2",
     "glob@^13.0.0": "^14.0.2",
     "glob@^13.0.6": "^14.0.6",
+    "test-exclude@^6.0.0": "^8.0.0",
+    "test-exclude@^7.0.1": "^8.0.0",
     "@react-native/gradle-plugin@npm:0.88.1": "patch:@react-native/gradle-plugin@npm%3A0.88.1#~/.yarn/patches/@react-native-gradle-plugin-npm-0.88.1-29b90e0737.patch"
   }
 }
