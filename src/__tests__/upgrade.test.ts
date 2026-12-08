@@ -42,7 +42,7 @@ describe('checkLibraryUpdate', () => {
             html_url:
               'https://github.com/solutionforest/AndroidHealthConnect/releases/tag/0.9.9',
           }),
-        } as Response)
+        }) as Response
     );
 
     const info = await checkLibraryUpdate({
@@ -71,7 +71,7 @@ describe('checkLibraryUpdate', () => {
             html_url:
               'https://github.com/solutionforest/AndroidHealthConnect/releases/tag/v0.2.2',
           }),
-        } as Response)
+        }) as Response
     );
 
     const info = await checkLibraryUpdate({
@@ -91,7 +91,7 @@ describe('checkLibraryUpdate', () => {
           ok: false,
           status: 404,
           json: async () => ({}),
-        } as Response)
+        }) as Response
     );
 
     const info = await checkLibraryUpdate({
@@ -124,7 +124,7 @@ describe('checkLibraryUpdate', () => {
             html_url:
               'https://github.com/solutionforest/AndroidHealthConnect/releases',
           }),
-        } as Response)
+        }) as Response
     );
 
     const info = await checkLibraryUpdate({
