@@ -163,9 +163,8 @@ export async function getHealthConnectAvailability(): Promise<HealthConnectAvail
 export async function requestPermissions(
   permissions: HealthPermission[]
 ): Promise<HealthPermission[]> {
-  const granted = await NativeAndroidHealthConnect.requestPermissions(
-    permissions
-  );
+  const granted =
+    await NativeAndroidHealthConnect.requestPermissions(permissions);
   return Array.from(granted) as HealthPermission[];
 }
 
@@ -176,9 +175,8 @@ export async function requestPermissions(
 export async function checkPermissions(
   permissions: HealthPermission[]
 ): Promise<HealthPermission[]> {
-  const granted = await NativeAndroidHealthConnect.checkPermissions(
-    permissions
-  );
+  const granted =
+    await NativeAndroidHealthConnect.checkPermissions(permissions);
   return Array.from(granted) as HealthPermission[];
 }
 
