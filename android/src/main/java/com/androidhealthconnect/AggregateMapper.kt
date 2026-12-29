@@ -96,7 +96,7 @@ internal object AggregateMapper {
         JSONObject().apply {
           put("startTime", row.startTime.toString())
           put("endTime", row.endTime.toString())
-          put("zoneOffset", row.zoneOffset?.toString() ?: JSONObject.NULL)
+          put("zoneOffset", row.zoneOffset.toString())
           put("result", resultToJson(recordType, row.result, specs))
         }
       )
