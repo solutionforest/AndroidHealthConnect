@@ -8603,23 +8603,23 @@ __metadata:
   linkType: hard
 
 "expo-dev-client@npm:~58.0.21":
-  version: 58.0.22
-  resolution: "expo-dev-client@npm:58.0.22"
+  version: 58.0.23
+  resolution: "expo-dev-client@npm:58.0.23"
   dependencies:
-    expo-dev-launcher: "npm:~58.1.0"
+    expo-dev-launcher: "npm:~58.1.1"
     expo-dev-menu: "npm:~58.0.13"
     expo-dev-menu-interface: "npm:~58.0.2"
     expo-manifests: "npm:~58.0.1"
     expo-updates-interface: "npm:~58.0.1"
   peerDependencies:
     expo: "*"
-  checksum: 10c0/fcee76bd2039d026bc86f3624ba003cf68146ca84ac045f5489f8fd482ff394fc2bb4632b4f0b3ac6951004fadc563c42fd4ced64c6065a5cb2da18c4fd5069d
+  checksum: 10c0/4222da01b7c335394f865ad0a7fdfac5a0a2102d2a1f64106642e61e0b9038f6f74aa05a746b49ae83b5faa0e84c50ad6f0f2eb24aef9ae43b68d284b49cd4f7
   languageName: node
   linkType: hard
 
-"expo-dev-launcher@npm:~58.1.0":
-  version: 58.1.0
-  resolution: "expo-dev-launcher@npm:58.1.0"
+"expo-dev-launcher@npm:~58.1.1":
+  version: 58.1.1
+  resolution: "expo-dev-launcher@npm:58.1.1"
   dependencies:
     "@expo/schema-utils": "npm:^58.0.3"
     expo-dev-menu: "npm:~58.0.13"
@@ -8627,7 +8627,7 @@ __metadata:
   peerDependencies:
     expo: "*"
     react-native: "*"
-  checksum: 10c0/9a003740829faa5552a98eb2f7595ceee572f7d4262b3ecd0ba460c5d4d110c9d95de87e11be1923c4535cca898221d7be4d4c86cc420ecc962a4276e4f24721
+  checksum: 10c0/dfc832ebd1f9cc20dcf992f414abb6fc27fd23f2da54f0164d83e3d27712d4e3f902d79b3e279494aa5e6f5e1250008b5432d24b9425426a4e3f6a66ab2d54f8
   languageName: node
   linkType: hard
 
