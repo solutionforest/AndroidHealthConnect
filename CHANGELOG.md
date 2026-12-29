@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Android build failure in host apps on Kotlin 2.5: removed a redundant safe call
+  in `AggregateMapper` that the library's warnings-as-errors setting rejected.
+
 ## [0.3.19] - 2026-12-01
 
 ### Fixed
